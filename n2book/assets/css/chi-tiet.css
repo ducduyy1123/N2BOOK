@@ -1,0 +1,108 @@
+/* ==========================================
+   CSS CÂU 6 - TRANG CHI TIẾT SẢN PHẨM (chi-tiet.css)
+   ========================================== */
+.product-detail-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 30px;
+    border: 1px solid #e2e8f0;
+    margin-top: 25px;
+    margin-bottom: 40px;
+    display: flex;
+    gap: 40px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.detail-image-box {
+    width: 340px;
+    flex-shrink: 0;
+}
+
+.detail-image {
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #f1f5f9;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.detail-content {
+    flex: 1;
+}
+
+.detail-category-badge {
+    display: inline-block;
+    background-color: #e6f4ea;
+    color: #065f46;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.detail-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 12px 0;
+    line-height: 1.3;
+}
+
+.detail-price {
+    font-size: 28px;
+    color: #e11d48;
+    font-weight: 800;
+    margin: 15px 0;
+}
+
+.detail-stock {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.detail-desc-box {
+    background-color: #f8fafc;
+    border-left: 4px solid #065f46;
+    padding: 15px 20px;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.add-to-cart-form {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.quantity-input {
+    width: 75px;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.btn-add-cart {
+    padding: 12px 28px;
+    background-color: #065f46;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.2s;
+}
+
+.btn-add-cart:hover {
+    background-color: #044e38;
+}

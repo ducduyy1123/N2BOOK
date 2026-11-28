@@ -1,0 +1,599 @@
+/* ==========================================
+   1. RESET & VARIABLE STYLES
+   ========================================== */
+:root {
+    --primary-color: #0b5e43;      /* Xanh lục đậm N2BOOK */
+    --primary-hover: #084934;
+    --bg-page: #f4f6f5;            /* Mầu nền xám nhạt */
+    --card-bg: #ffffff;
+    --text-main: #1f2937;
+    --text-muted: #6b7280;
+    --border-color: #e5e7eb;
+    --radius-lg: 12px;
+    --radius-md: 8px;
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+/* ==========================================
+   2. HEADER
+   ========================================== */
+.site-header {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    padding: 12px 0;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.logo-icon {
+    font-size: 1.4rem;
+    border: 2px solid #ffffff;
+    padding: 4px 6px;
+    border-radius: 6px;
+}
+
+.logo-text {
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Thanh tìm kiếm */
+.search-box {
+    flex: 1;
+    max-width: 500px;
+    display: flex;
+    background: #ffffff;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.search-box input {
+    width: 100%;
+    border: none;
+    padding: 9px 16px;
+    outline: none;
+    font-size: 0.9rem;
+}
+
+.search-box button {
+    background: transparent;
+    border: none;
+    padding: 0 16px;
+    color: var(--text-muted);
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+/* User actions bên phải header */
+.header-user-actions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.cart-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.cart-icon-wrap {
+    position: relative;
+    font-size: 1.2rem;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background: #eab308;
+    color: #000000;
+    font-size: 0.7rem;
+    font-weight: 700;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.user-menu-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.header-avatar {
+    width: 32px;
+    height: 32px;
+    background-color: #a86e3b;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.arrow-icon {
+    font-size: 0.75rem;
+    opacity: 0.8;
+}
+
+/* ==========================================
+   3. BREADCRUMB
+   ========================================== */
+.breadcrumb-bar {
+    padding: 16px 0;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.breadcrumb-bar a {
+    color: var(--text-muted);
+    text-decoration: none;
+}
+
+.breadcrumb-bar .separator {
+    margin: 0 8px;
+    color: #9ca3af;
+}
+
+.breadcrumb-bar .current {
+    color: var(--text-main);
+    font-weight: 500;
+}
+
+/* ==========================================
+   4. BỐ CỤC CHÍNH (LAYOUT)
+   ========================================== */
+.main-layout {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    padding-bottom: 60px;
+}
+
+/* ==========================================
+   5. SIDEBAR BÊN TRÁI
+   ========================================== */
+.sidebar {
+    width: 280px;
+    background: var(--card-bg);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    padding: 24px 16px;
+    flex-shrink: 0;
+}
+
+.sidebar-title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+}
+
+.sidebar-user-card {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 12px;
+}
+
+.avatar-circle {
+    width: 80px;
+    height: 80px;
+    background-color: #a86e3b;
+    color: #ffffff;
+    font-size: 1.6rem;
+    font-weight: 700;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px auto;
+}
+
+.user-fullname {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 4px;
+}
+
+.user-membership {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.user-membership i {
+    color: #f59e0b;
+    margin-right: 3px;
+}
+
+/* Sidebar Nav Links */
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    padding: 12px 14px;
+    text-decoration: none;
+    color: var(--text-main);
+    font-size: 0.88rem;
+    border-radius: var(--radius-md);
+    transition: all 0.2s;
+}
+
+.nav-link .nav-icon {
+    width: 20px;
+    font-size: 1rem;
+    margin-right: 12px;
+    color: var(--text-muted);
+}
+
+.nav-link span {
+    flex: 1;
+}
+
+.nav-link .chevron {
+    font-size: 0.75rem;
+    color: #9ca3af;
+}
+
+.nav-link:hover {
+    background-color: #f8fafc;
+}
+
+.nav-link.active {
+    background-color: #e6f2ed;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.nav-link.active .nav-icon,
+.nav-link.active .chevron {
+    color: var(--primary-color);
+}
+
+.logout-link {
+    color: #dc2626;
+    margin-top: 8px;
+}
+
+.logout-link .nav-icon {
+    color: #dc2626;
+}
+
+/* ==========================================
+   6. MAIN CONTENT AREA
+   ========================================== */
+.content-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.card-box {
+    background: var(--card-bg);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    padding: 28px;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.card-header.space-between {
+    justify-content: space-between;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.header-icon-box {
+    width: 44px;
+    height: 44px;
+    background-color: #e6f2ed;
+    color: var(--primary-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+}
+
+.header-text .sub-title {
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+    display: block;
+}
+
+.header-text .main-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.view-all-link {
+    font-size: 0.85rem;
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ==========================================
+   7. FORM THÔNG TIN CÁ NHÂN
+   ========================================== */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.form-group input {
+    padding: 11px 16px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    font-size: 0.9rem;
+    color: var(--text-main);
+    outline: none;
+    transition: border-color 0.2s;
+    background-color: #fafafa;
+}
+
+.form-group input:focus {
+    border-color: var(--primary-color);
+    background-color: #ffffff;
+}
+
+.btn-submit {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border: none;
+    padding: 11px 22px;
+    border-radius: var(--radius-md);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.2s;
+}
+
+.btn-submit:hover {
+    background-color: var(--primary-hover);
+}
+
+/* ==========================================
+   8. ĐƠN HÀNG GẦN ĐÂY
+   ========================================== */
+.order-card {
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 20px;
+}
+
+.order-meta {
+    display: flex;
+    gap: 32px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    padding-bottom: 16px;
+    border-bottom: 1px dashed var(--border-color);
+    margin-bottom: 20px;
+}
+
+.order-meta strong {
+    color: var(--text-main);
+    margin-left: 4px;
+}
+
+.order-body {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.order-products {
+    display: flex;
+    align-items: center;
+}
+
+.product-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.book-covers {
+    display: flex;
+    gap: 8px;
+}
+
+.cover-thumb {
+    width: 42px;
+    height: 56px;
+    border-radius: 4px;
+    color: #ffffff;
+    font-size: 0.55rem;
+    font-weight: 700;
+    text-align: center;
+    padding: 6px 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+    line-height: 1.2;
+}
+
+.thumb-red {
+    background-color: #8b2500;
+}
+
+.thumb-blue {
+    background-color: #0f2b48;
+}
+
+.product-names p {
+    font-size: 0.88rem;
+    color: var(--text-main);
+    margin-bottom: 4px;
+}
+
+.product-names p:last-child {
+    margin-bottom: 0;
+}
+
+/* Right order summary */
+.order-summary {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 16px;
+}
+
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.badge-shipping {
+    background-color: #fef3c7;
+    color: #d97706;
+}
+
+.status-badge .dot {
+    width: 6px;
+    height: 6px;
+    background-color: #d97706;
+    border-radius: 50%;
+}
+
+.price-wrap {
+    text-align: right;
+}
+
+.price-label {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-bottom: 2px;
+}
+
+.price-value {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* ==========================================
+   9. RESPONSIVE
+   ========================================== */
+@media (max-width: 992px) {
+    .main-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+}
+
+@media (max-width: 640px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .order-body {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .order-summary {
+        align-items: flex-start;
+        width: 100%;
+        border-top: 1px solid var(--border-color);
+        padding-top: 16px;
+    }
+
+    .price-wrap {
+        text-align: left;
+    }
+}

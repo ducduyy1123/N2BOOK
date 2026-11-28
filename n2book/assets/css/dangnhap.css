@@ -1,0 +1,220 @@
+/* 1. KHAI BÁO BIẾN CƠ BẢN & RESET */
+:root {
+  --primary-red: #0C6B57;
+  --dark-red: #0C6B57;
+  --bg-main: #F5F5F5;
+  --bg-white: #FFFFFF;
+  --text-dark: #333333;
+  --text-gray: #666666;
+  --border-color: #E0E0E0;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-dark);
+  line-height: 1.5;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/*2. STYLES TRANG AUTH (LOGIN / REGISTER) */
+.bg-gray-page {
+  background-color: #F4F6F8;
+}
+
+.simple-header {
+  background-color: #fff;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  background-color: var(--primary-red);
+  color: #fff;
+  font-weight: bold;
+  font-size: 22px;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+.back-link {
+  color: var(--primary-red);
+  font-size: 14px;
+}
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  padding: 40px 0;
+}
+
+.auth-box {
+  background-color: #fff;
+  width: 100%;
+  max-width: 450px;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+  padding: 30px;
+}
+
+.auth-box-wide {
+  max-width: 500px;
+}
+
+.auth-tabs {
+  display: flex;
+  margin: -30px -30px 30px -30px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.tab-item {
+  flex: 1;
+  text-align: center;
+  padding: 15px 0;
+  font-weight: bold;
+  color: var(--text-gray);
+  background-color: #F8F8F8;
+}
+
+.tab-item.active {
+  color: var(--primary-red);
+  background-color: #fff;
+  border-bottom: 3px solid var(--primary-red);
+}
+
+.auth-title {
+  text-align: center;
+  color: var(--primary-red);
+  font-size: 20px;
+}
+
+.auth-subtitle {
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-gray);
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #CCC;
+  border-radius: 6px;
+  outline: none;
+}
+
+.form-row-between {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.checkbox-label {
+  font-size: 13px;
+}
+
+.forgot-password {
+  color: var(--primary-red);
+}
+
+.btn-submit {
+  width: 100%;
+  background-color: var(--primary-red);
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.auth-divider {
+  text-align: center;
+  margin: 20px 0;
+  border-bottom: 1px solid var(--border-color);
+  line-height: 0.1em;
+}
+
+.auth-divider span {
+  background: #fff;
+  padding: 0 10px;
+  font-size: 12px;
+  color: var(--text-gray);
+}
+
+.social-login {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-social {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background-color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-facebook {
+  background-color: #3B5998;
+  color: #fff;
+  border: none;
+}
+
+.auth-footer-text {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 20px;
+  color: var(--text-gray);
+}
+
+.auth-footer-text a {
+  color: var(--primary-red);
+  font-weight: bold;
+}

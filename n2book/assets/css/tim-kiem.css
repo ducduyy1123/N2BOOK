@@ -1,0 +1,94 @@
+/* ==========================================
+   CSS CÂU 5 - TRANG TÌM KIẾM & BỘ LỌC (tim-kiem.css)
+   ========================================== */
+.search-layout {
+    display: flex;
+    gap: 25px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.search-sidebar {
+    width: 260px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    height: fit-content;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #065f46;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.filter-group {
+    margin-bottom: 18px;
+}
+
+.filter-label {
+    display: block;
+    font-weight: 600;
+    font-size: 13px;
+    color: #475569;
+    margin-bottom: 6px;
+}
+
+.filter-select, .filter-input {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 13px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.filter-select:focus, .filter-input:focus {
+    border-color: #065f46;
+}
+
+.filter-input-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.btn-apply-filter {
+    width: 100%;
+    padding: 10px;
+    background-color: #065f46;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.btn-apply-filter:hover {
+    background-color: #044e38;
+}
+
+.search-main {
+    flex: 1;
+}
+
+.search-meta-info {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.search-meta-info strong {
+    color: #065f46;
+}

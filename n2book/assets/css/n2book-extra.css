@@ -1,0 +1,101 @@
+/* ===== CSS bổ sung cho các thành phần MỚI (thông báo, đánh giá, form admin...) =====
+   Không đụng vào CSS gốc của từng trang. */
+.flash{margin:15px auto 0;padding:12px 16px;border-radius:8px;font-size:14px;font-weight:500}
+.flash-ok{background:#ecfdf5;color:#065f46;border:1px solid #a7f3d0}
+.flash-error{background:#fef2f2;color:#b91c1c;border:1px solid #fecaca}
+.form-error{color:#b91c1c;background:#fef2f2;border:1px solid #fecaca;border-radius:8px;padding:10px 14px;margin-bottom:14px;font-size:14px;text-align:left}
+.cart-btn{position:relative}
+.cart-badge{background:#ef4444;color:#fff;font-size:11px;font-weight:700;min-width:18px;height:18px;line-height:18px;border-radius:9px;text-align:center;padding:0 5px;margin-left:6px;display:inline-block}
+.inline-form{display:inline}
+.link-button{background:none;border:0;padding:0;cursor:pointer;font:inherit;color:inherit}
+.qty-form{display:inline-flex;align-items:center;gap:6px}
+.qty-form .qty-btn{width:30px;height:30px;border:1px solid #d1d5db;background:#fff;border-radius:6px;cursor:pointer;font-size:16px}
+.qty-form input[type=number]{width:46px;height:30px;text-align:center;border:1px solid #d1d5db;border-radius:6px}
+.btn-remove{background:none;border:0;cursor:pointer;color:#ef4444;font-size:16px}
+.empty-state{text-align:center;padding:30px;color:#6b7280}
+/* Chi tiết sách */
+.detail-meta{margin:10px 0;padding:0;list-style:none;font-size:14px;color:#475569}
+.detail-meta li{padding:3px 0}
+.detail-meta strong{color:#1f2937;display:inline-block;min-width:110px}
+.stars{color:#f59e0b;letter-spacing:1px}
+.review-section{margin:30px 0}
+.review-card{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:14px 16px;margin-bottom:12px}
+.review-card small{color:#6b7280}
+.review-form{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:16px;margin-top:14px}
+.review-form select,.review-form textarea{width:100%;padding:8px;border:1px solid #d1d5db;border-radius:6px;margin:6px 0 10px;font-family:inherit}
+.btn-green{background:#065f46;color:#fff;border:0;border-radius:8px;padding:10px 18px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}
+.btn-green:hover{background:#047857}
+.btn-green[disabled]{background:#9ca3af;cursor:not-allowed}
+.out-of-stock{color:#b91c1c;font-weight:600}
+/* Trạng thái đơn hàng */
+.st-cancel{background:#fee2e2;color:#b91c1c}
+.adm-status-badge,.status-pill{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600}
+.status-pill.adm-status-pending{background:#fef3c7;color:#b45309}
+.status-pill.adm-status-in-stock{background:#d1fae5;color:#065f46}
+.status-pill.adm-status-shipping{background:#dbeafe;color:#1d4ed8}
+.order-box{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:14px 16px;margin-bottom:14px}
+.order-box h4{margin-bottom:6px}
+.order-box table{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px}
+.order-box th,.order-box td{padding:6px 4px;border-bottom:1px solid #f1f5f9;text-align:left}
+/* Admin */
+.admin-link-site{color:#065f46;font-size:14px;font-weight:600;text-decoration:none}
+.is-admin .content-area .panel{background:#fff;border:1px solid #e5e7eb;border-radius:12px;padding:20px;margin-bottom:20px}
+.admin-form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.admin-form .full{grid-column:1/-1}
+.admin-form label{display:block;font-size:13px;font-weight:600;color:#374151}
+.admin-form input,.admin-form select,.admin-form textarea{width:100%;margin-top:5px;padding:9px 10px;border:1px solid #d1d5db;border-radius:8px;font-family:inherit;font-size:14px}
+.admin-form textarea{min-height:90px}
+.form-actions{display:flex;gap:10px;margin-top:6px}
+.btn-secondary{background:#e5e7eb;color:#111827;border:0;border-radius:8px;padding:10px 18px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}
+.toolbar-form{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px;align-items:center}
+.toolbar-form input,.toolbar-form select{padding:8px 10px;border:1px solid #d1d5db;border-radius:8px}
+.book-thumb-img{width:38px;height:52px;object-fit:cover;border-radius:4px;margin-right:10px;vertical-align:middle;background:#f1f5f9}
+.simple-table{width:100%;border-collapse:collapse;font-size:14px}
+.simple-table th,.simple-table td{padding:10px 8px;border-bottom:1px solid #e5e7eb;text-align:left}
+.simple-table th{background:#f9fafb;font-size:12px;text-transform:uppercase;color:#6b7280}
+.simple-table td.num,.simple-table th.num{text-align:right}
+.tag-muted{color:#6b7280;font-size:12px}
+.bar-row{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:13px}
+.bar-row .bar-label{width:42px;color:#6b7280}
+.bar-row .bar-track{flex:1;background:#f1f5f9;border-radius:6px;height:16px;overflow:hidden}
+.bar-row .bar-fill{background:#0c6b57;height:100%}
+.bar-row .bar-value{width:130px;text-align:right}
+/* ===== Voucher, thanh toán, hủy đơn ===== */
+.voucher-row{display:flex;gap:8px;margin-top:8px}
+.voucher-row input{flex:1;padding:10px 12px;border:1px solid #d1d5db;border-radius:8px;text-transform:uppercase}
+.voucher-apply{background:#065f46;color:#fff;border:0;border-radius:8px;padding:0 16px;font-weight:600;cursor:pointer}
+.voucher-applied{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46;border-radius:8px;padding:10px 12px;margin-top:8px;font-size:14px}
+.voucher-remove{color:#b91c1c;font-weight:600}
+.voucher-error{color:#b91c1c;font-size:13px;margin-top:8px}
+.pay-grid{display:flex;gap:30px;flex-wrap:wrap;align-items:flex-start;margin:14px 0}
+.pay-info{flex:1;min-width:260px}
+.pay-info p{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px dashed #e5e7eb;font-size:15px}
+.pay-info p span{color:#6b7280}
+.pay-amount{color:#b91c1c;font-size:18px}
+.pay-qr{text-align:center}
+.pay-qr small{display:block;color:#6b7280;margin-top:6px}
+.order-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.cancel-form{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.cancel-form select{padding:8px;border:1px solid #d1d5db;border-radius:8px;max-width:260px}
+.btn-danger{background:#fff;color:#b91c1c;border:1px solid #fca5a5;border-radius:8px;padding:9px 14px;font-weight:600;cursor:pointer}
+.btn-danger:hover{background:#fef2f2}
+.refund-flag{background:#fef3c7;color:#b45309;border-radius:999px;padding:2px 8px;font-size:11px;font-weight:700;margin-left:6px}
+/* ===== Chân trang, phân trang, đổi ảnh đại diện ===== */
+.site-footer{background:#0f3d33;color:#d1e7df;margin-top:40px;padding:28px 0 0;font-size:14px}
+.site-footer .footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;padding-bottom:18px}
+.site-footer strong{display:block;color:#fff;margin-bottom:8px}
+.site-footer .footer-logo{font-size:20px;letter-spacing:1px}
+.site-footer p{line-height:1.6}
+.site-footer .footer-copy{border-top:1px solid rgba(255,255,255,.15);text-align:center;padding:12px;font-size:12px;color:#9cc7ba}
+.phan-trang{margin:22px 0;text-align:center}
+.phan-trang a{display:inline-block;min-width:34px;padding:6px 10px;border:1px solid #d1d5db;border-radius:8px;text-decoration:none;color:#1f2937;background:#fff;margin:0 2px}
+.avatar-circle{overflow:hidden}
+.avatar-form{text-align:center;margin-top:8px}
+.avatar-pick{font-size:12px;color:#065f46;cursor:pointer;font-weight:600;text-decoration:underline}
+.header-avatar{overflow:hidden}
+
+/* ===== Trang đăng nhập / đăng ký: căn giữa hộp, footer luôn nằm sát đáy ===== */
+body.bg-gray-page{min-height:100vh;display:flex;flex-direction:column}
+body.bg-gray-page .auth-container{flex:1;align-items:center;padding:40px 15px}
+body.bg-gray-page .auth-box{margin:0 auto}
+body.bg-gray-page .site-footer{margin-top:0}

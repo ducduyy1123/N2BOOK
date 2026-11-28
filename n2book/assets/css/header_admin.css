@@ -1,0 +1,102 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 7px;
+    color: #111827;
+}
+
+.header p {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.notification {
+    position: relative;
+    border: none;
+    background: white;
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    font-size: 18px;
+    color: #555;
+    cursor: pointer;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.notification span {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: #ef4444;
+    color: #fff;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* Định dạng khối profile */
+.header .profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.header .profile-avatar {
+    width: 38px;
+    height: 38px;
+    background-color: #b45309;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.header .profile strong {
+    font-size: 14px;
+    color: #111827;
+    display: block;
+    line-height: 1.2;
+}
+
+.header .profile small {
+    font-size: 12px;
+    color: #6b7280;
+}
+
+.header .profile .fa-chevron-down {
+    font-size: 11px;
+    color: #6b7280;
+    margin-left: 4px;
+}
+
+/* Định dạng chuẩn header admin để không bị lệch khung */
+header.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 30px auto;
+    padding: 0 15px;
+    box-sizing: border-box;
+}

@@ -1,0 +1,373 @@
+/* Reset & Style Chung */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #f4f5f7 !important;
+  color: #333333;
+  margin: 0;
+  padding: 0;
+}
+
+.adm-wrapper {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+/* Topbar Header Admin */
+.adm-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.adm-title-box h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+}
+
+.adm-title-box .adm-subtitle {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.adm-user-box {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.adm-notif-btn {
+  position: relative;
+  width: 38px;
+  height: 38px;
+  background-color: #eef2f6;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  color: #4b5563;
+  cursor: pointer;
+}
+
+.adm-notif-btn .adm-badge {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  background-color: #dc2626;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #ffffff;
+}
+
+.adm-profile-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.adm-avatar {
+  width: 38px;
+  height: 38px;
+  background-color: #0d5c3a;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.adm-user-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.adm-user-meta .adm-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1f2937;
+  line-height: 1.2;
+}
+
+.adm-user-meta .adm-role {
+  font-size: 11px;
+  color: #6b7280;
+}
+
+.adm-dropdown-icon {
+  font-size: 11px;
+  color: #6b7280;
+  margin-left: 2px;
+}
+
+/* Layout Body Grid */
+.adm-body-grid {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+/* Sidebar Menu Bên Trái */
+.adm-sidebar {
+  width: 240px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  flex-shrink: 0;
+}
+
+.adm-sidebar-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #135f3d;
+  letter-spacing: 0.3px;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.adm-sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.adm-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.adm-nav-item i {
+  font-size: 14px;
+  width: 18px;
+  text-align: center;
+}
+
+.adm-nav-item:hover {
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+.adm-nav-item.active {
+  background-color: #e2f0d9;
+  color: #0d5c3a;
+  font-weight: 600;
+}
+
+/* Vùng Nội Dung Chính Bên Phải */
+.adm-main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+/* Grid 4 Thẻ Thống Kê (Stat Cards) */
+.adm-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.adm-stat-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.adm-stat-title {
+  font-size: 13px;
+  color: #6b7280;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.adm-stat-value {
+  font-size: 26px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.adm-stat-sub {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.adm-stat-sub.positive {
+  color: #10b981;
+}
+
+.adm-stat-sub.neutral {
+  color: #6b7280;
+}
+
+/* Card Dùng Chung (Cho Chart và Table) */
+.adm-dashboard-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px 28px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.adm-card-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+/* Biểu Đồ Doanh Thu (Chart) */
+.adm-chart-container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  height: 200px;
+  padding: 10px 0 0 0;
+  border-bottom: 2px solid #f3f4f6;
+}
+
+.adm-chart-bar-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  height: 100%;
+  justify-content: flex-end;
+  flex: 1;
+}
+
+.adm-chart-bar {
+  width: 32px;
+  background-color: #0d5c3a;
+  border-radius: 4px 4px 0 0;
+  transition: height 0.3s ease;
+}
+
+.adm-chart-bar:hover {
+  background-color: #09452b;
+}
+
+.adm-chart-label {
+  font-size: 12px;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+/* Bảng Đơn Hàng Mới Nhất */
+.adm-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.adm-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.adm-table th {
+  background-color: #f9fafb;
+  color: #374151;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 12px 14px;
+  border-top: 1px solid #f3f4f6;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.adm-table td {
+  padding: 14px;
+  border-bottom: 1px solid #f3f4f6;
+  font-size: 13px;
+  color: #1f2937;
+  vertical-align: middle;
+}
+
+.adm-price {
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Badge Trạng Thái */
+.adm-status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.adm-status-in-stock {
+  background-color: #e6f4ea;
+  color: #137333;
+}
+
+.adm-status-pending {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.adm-status-shipping {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+/* Link Chi Tiết */
+.adm-link-detail {
+  color: #0d5c3a;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.adm-link-detail:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .adm-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .adm-stats-grid {
+    grid-template-columns: 1fr;
+  }
+  .adm-body-grid {
+    flex-direction: column;
+  }
+  .adm-sidebar {
+    width: 100%;
+  }
+}
