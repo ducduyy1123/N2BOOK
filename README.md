@@ -1,4 +1,3 @@
-# N2BOOK – Website Bán Sách Trực Tuyến
 
 ## 1. Giới thiệu
 
